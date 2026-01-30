@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-01-26T17:22:32.910183+00:00",
+  "status": "ok",
+  "layer": "silver",
+  "input_dir": "data/processed/bronze",
+  "output_dir": "data/processed/silver",
+  "schema_path": "contracts/rips_schema.yaml",
+  "parts_processed": 3,
+  "rows_in_total": 1500000,
+  "rows_out_total": 1500000,
+  "config": {
+    "drop_unexpected_columns": true,
+    "parse_dates": true,
+    "deduplicate": false,
+    "deduplicate_subset": [],
+    "max_parts": 3
+  },
+  "run_at": "2026-01-26T17:22:32.914064+00:00"
+}

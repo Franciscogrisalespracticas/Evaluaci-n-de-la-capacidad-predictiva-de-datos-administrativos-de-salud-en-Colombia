@@ -1,0 +1,58 @@
+#####################################
+# PYTHON / ENTORNOS
+#####################################
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+#####################################
+# EDITORES / SISTEMA
+#####################################
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+#####################################
+# SECRETOS
+#####################################
+.env
+.env.*
+
+#####################################
+# DATASETS PESADOS (NO SUBIR)
+#####################################
+# Ignora solo datasets, no la carpeta completa
+data/raw/*.csv
+data/raw/*.parquet
+data/raw/*.xlsx
+data/raw/*.zip
+data/raw/*.7z
+
+# Si también generas data grande en processed:
+data/processed/**/*.parquet
+data/processed/**/*.csv
+
+# Bloqueo global opcional (si NO quieres subir ningún csv/parquet en todo el repo)
+# *.csv
+# *.parquet
+# *.xlsx
+
+#####################################
+# OUTPUTS / CACHE / RESULTADOS
+#####################################
+.ipynb_checkpoints/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+
+# Artefactos de modelos y runs (suelen pesar)
+models/artifacts/
+**/*.joblib
+**/*.pkl
+
+# Logs
+*.log
+logs/

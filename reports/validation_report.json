@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-01-26T15:54:28.158203+00:00",
+  "status": "ok",
+  "stats": {
+    "rows": 38000000,
+    "cols": 6
+  },
+  "issues": {
+    "missing_required_columns": [],
+    "unexpected_columns": [],
+    "type_mismatches": []
+  },
+  "dataset": "RIPS",
+  "raw_path": "data/raw/Rips.csv",
+  "run_at": "2026-01-26T15:54:28.162128+00:00"
+}

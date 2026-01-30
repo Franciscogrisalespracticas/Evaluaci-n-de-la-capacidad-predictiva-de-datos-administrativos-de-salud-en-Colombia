@@ -1,0 +1,182 @@
+{
+  "generated_at": "2026-01-26T17:22:32.910213+00:00",
+  "layer": "silver_quality",
+  "parts": [
+    {
+      "rows_in": 500000,
+      "cols_in": 6,
+      "type_cast": [
+        {
+          "column": "Departamento",
+          "declared": "string",
+          "before": "str",
+          "after": "string"
+        },
+        {
+          "column": "Municipio",
+          "declared": "string",
+          "before": "str",
+          "after": "string"
+        },
+        {
+          "column": "Año",
+          "declared": "int",
+          "before": "int64",
+          "after": "Int64"
+        },
+        {
+          "column": "TipoAtencion",
+          "declared": "string",
+          "before": "str",
+          "after": "string"
+        },
+        {
+          "column": "Diagnostico",
+          "declared": "string",
+          "before": "str",
+          "after": "string"
+        },
+        {
+          "column": "NumeroAtenciones",
+          "declared": "int",
+          "before": "int64",
+          "after": "Int64"
+        }
+      ],
+      "nulls": {
+        "Departamento": 0,
+        "Municipio": 0,
+        "Año": 0,
+        "TipoAtencion": 0,
+        "Diagnostico": 0,
+        "NumeroAtenciones": 0
+      },
+      "rows_out": 500000,
+      "cols_out": 6,
+      "dedup": {
+        "enabled": false
+      },
+      "part_file_in": "rips_bronze_part_00000.parquet",
+      "part_file_out": "rips_silver_part_00000.parquet",
+      "part_index": 0
+    },
+    {
+      "rows_in": 500000,
+      "cols_in": 6,
+      "type_cast": [
+        {
+          "column": "Departamento",
+          "declared": "string",
+          "before": "str",
+          "after": "string"
+        },
+        {
+          "column": "Municipio",
+          "declared": "string",
+          "before": "str",
+          "after": "string"
+        },
+        {
+          "column": "Año",
+          "declared": "int",
+          "before": "int64",
+          "after": "Int64"
+        },
+        {
+          "column": "TipoAtencion",
+          "declared": "string",
+          "before": "str",
+          "after": "string"
+        },
+        {
+          "column": "Diagnostico",
+          "declared": "string",
+          "before": "str",
+          "after": "string"
+        },
+        {
+          "column": "NumeroAtenciones",
+          "declared": "int",
+          "before": "int64",
+          "after": "Int64"
+        }
+      ],
+      "nulls": {
+        "Departamento": 0,
+        "Municipio": 0,
+        "Año": 0,
+        "TipoAtencion": 0,
+        "Diagnostico": 0,
+        "NumeroAtenciones": 0
+      },
+      "rows_out": 500000,
+      "cols_out": 6,
+      "dedup": {
+        "enabled": false
+      },
+      "part_file_in": "rips_bronze_part_00001.parquet",
+      "part_file_out": "rips_silver_part_00001.parquet",
+      "part_index": 1
+    },
+    {
+      "rows_in": 500000,
+      "cols_in": 6,
+      "type_cast": [
+        {
+          "column": "Departamento",
+          "declared": "string",
+          "before": "str",
+          "after": "string"
+        },
+        {
+          "column": "Municipio",
+          "declared": "string",
+          "before": "str",
+          "after": "string"
+        },
+        {
+          "column": "Año",
+          "declared": "int",
+          "before": "int64",
+          "after": "Int64"
+        },
+        {
+          "column": "TipoAtencion",
+          "declared": "string",
+          "before": "str",
+          "after": "string"
+        },
+        {
+          "column": "Diagnostico",
+          "declared": "string",
+          "before": "str",
+          "after": "string"
+        },
+        {
+          "column": "NumeroAtenciones",
+          "declared": "int",
+          "before": "int64",
+          "after": "Int64"
+        }
+      ],
+      "nulls": {
+        "Departamento": 0,
+        "Municipio": 0,
+        "Año": 0,
+        "TipoAtencion": 0,
+        "Diagnostico": 0,
+        "NumeroAtenciones": 0
+      },
+      "rows_out": 500000,
+      "cols_out": 6,
+      "dedup": {
+        "enabled": false
+      },
+      "part_file_in": "rips_bronze_part_00002.parquet",
+      "part_file_out": "rips_silver_part_00002.parquet",
+      "part_index": 2
+    }
+  ],
+  "parts_count": 3,
+  "note": "Si quieres el detalle completo por parte, lo exportamos a un archivo separado."
+}

@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-01-26T19:54:57.618619+00:00",
+  "status": "ok",
+  "layer": "gold",
+  "input_dir": "data/processed/silver",
+  "output_dir": "data/processed/gold",
+  "max_parts": 0,
+  "outputs": {
+    "gold_base_dataset": "data/processed/gold\\rips_gold_base.parquet",
+    "atenciones_por_anio": "data/processed/gold\\rips_atenciones_por_anio.parquet",
+    "top_diagnosticos_por_anio": "data/processed/gold\\rips_top_diagnosticos_por_anio.parquet"
+  },
+  "metrics": [
+    {
+      "metric": "gold_base_dataset",
+      "parts_processed": 3,
+      "rows_read_total": 1500000,
+      "rows_out": 1500000,
+      "note": "Dataset a nivel fila (silver concatenado) para Feature Engineering."
+    },
+    {
+      "metric": "atenciones_por_anio",
+      "parts_processed": 3,
+      "rows_read_total": 1500000,
+      "years_count": 13
+    },
+    {
+      "metric": "top_diagnosticos_por_anio",
+      "top_n": 10,
+      "parts_processed": 3,
+      "rows_read_total": 1500000,
+      "rows_out": 130
+    }
+  ],
+  "run_at": "2026-01-26T19:54:57.639499+00:00"
+}

@@ -1,0 +1,209 @@
+{
+  "step": "Paso 1 - Ingesta PRO (sin limpieza)",
+  "timestamp_utc": "2026-01-26T13:08:40.682126+00:00",
+  "input": {
+    "path": "D:\\Especializacion IA\\proyecto_salud_colombia\\data\\raw\\Rips.csv",
+    "file_name": "Rips.csv",
+    "size_bytes": 4529617958,
+    "sha256": "742a283089caea9a4c97475bbb6bf6c469c176ed2b7d7481cd9966d8573a4a0d",
+    "modified_time_utc": "2026-01-23T23:43:57.173615+00:00"
+  },
+  "read": {
+    "engine": "pandas.read_csv",
+    "sample_rows": 5000
+  },
+  "dataset": {
+    "rows": 5000,
+    "columns": 6,
+    "column_names": [
+      "Departamento",
+      "Municipio",
+      "AÃ±o",
+      "TipoAtencion",
+      "Diagnostico",
+      "NumeroAtenciones"
+    ],
+    "memory_mb_estimate": 1.4830856323242188,
+    "dtypes": {
+      "Departamento": "str",
+      "Municipio": "str",
+      "AÃ±o": "int64",
+      "TipoAtencion": "str",
+      "Diagnostico": "str",
+      "NumeroAtenciones": "int64"
+    }
+  },
+  "profiling": {
+    "fast_mode": false,
+    "topk": 5,
+    "profiled_columns": 6,
+    "total_columns": 6,
+    "per_column": {
+      "Departamento": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_ratio": 0.0,
+        "unique_count": 2,
+        "top_values": [
+          {
+            "value": "05 - Antioquia",
+            "count": 4993
+          },
+          {
+            "value": "15 - BoyacÃÂ¡",
+            "count": 7
+          }
+        ]
+      },
+      "Municipio": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_ratio": 0.0,
+        "unique_count": 25,
+        "top_values": [
+          {
+            "value": "05541 - PeÃÂ±ol",
+            "count": 866
+          },
+          {
+            "value": "05088 - Bello",
+            "count": 809
+          },
+          {
+            "value": "05576 - Pueblorrico",
+            "count": 505
+          },
+          {
+            "value": "05604 - Remedios",
+            "count": 483
+          },
+          {
+            "value": "05091 - Betania",
+            "count": 376
+          }
+        ]
+      },
+      "AÃ±o": {
+        "dtype": "int64",
+        "null_count": 0,
+        "null_ratio": 0.0,
+        "unique_count": 12,
+        "top_values": [
+          {
+            "value": "2012",
+            "count": 1058
+          },
+          {
+            "value": "2009",
+            "count": 910
+          },
+          {
+            "value": "2011",
+            "count": 529
+          },
+          {
+            "value": "2015",
+            "count": 502
+          },
+          {
+            "value": "2013",
+            "count": 495
+          }
+        ],
+        "numeric_min": 2009.0,
+        "numeric_max": 2021.0
+      },
+      "TipoAtencion": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_ratio": 0.0,
+        "unique_count": 4,
+        "top_values": [
+          {
+            "value": "CONSULTAS",
+            "count": 2867
+          },
+          {
+            "value": "PROCEDIMIENTOS DE SALUD",
+            "count": 1226
+          },
+          {
+            "value": "URGENCIAS",
+            "count": 522
+          },
+          {
+            "value": "HOSPITALIZACIONES",
+            "count": 385
+          }
+        ]
+      },
+      "Diagnostico": {
+        "dtype": "str",
+        "null_count": 0,
+        "null_ratio": 0.0,
+        "unique_count": 2679,
+        "top_values": [
+          {
+            "value": "I500 - INSUFICIENCIA CARDIACA CONGESTIVA",
+            "count": 13
+          },
+          {
+            "value": "I219 - INFARTO AGUDO DEL MIOCARDIO, SIN OTRA ESPECIFICACION",
+            "count": 12
+          },
+          {
+            "value": "G560 - SINDROME DEL TUNEL CARPIANO",
+            "count": 10
+          },
+          {
+            "value": "K359 - APENDICITIS AGUDA, NO ESPECIFICADA",
+            "count": 10
+          },
+          {
+            "value": "Z358 - SUPERVISION DE OTROS EMBARAZOS DE ALTO RIESGO",
+            "count": 9
+          }
+        ]
+      },
+      "NumeroAtenciones": {
+        "dtype": "int64",
+        "null_count": 0,
+        "null_ratio": 0.0,
+        "unique_count": 271,
+        "top_values": [
+          {
+            "value": "1",
+            "count": 1651
+          },
+          {
+            "value": "2",
+            "count": 811
+          },
+          {
+            "value": "3",
+            "count": 406
+          },
+          {
+            "value": "4",
+            "count": 291
+          },
+          {
+            "value": "5",
+            "count": 196
+          }
+        ],
+        "numeric_min": 1.0,
+        "numeric_max": 21605.0
+      }
+    }
+  },
+  "anomalies": {},
+  "schema_check": {
+    "available": false,
+    "contract_path": "D:\\Especializacion IA\\proyecto_salud_colombia\\contracts\\rips_schema.yaml",
+    "reason": "No se pudo leer el contrato (puede faltar PyYAML o el archivo no existe)."
+  },
+  "notes": [
+    "Para validación YAML: pip install pyyaml"
+  ]
+}

@@ -1,0 +1,69 @@
+version: 1
+dataset: rips_aggregate
+description: >
+  Dataset agregado de atenciones en salud (Colombia), consolidado por
+  Departamento, Municipio, Año, Tipo de Atención y Diagnóstico.
+  Este contrato define el esquema mínimo esperado para ingesta y ETL.
+
+primary_keys:
+  - Departamento
+  - Municipio
+  - Año
+  - TipoAtencion
+  - Diagnostico
+
+columns:
+  - name: Departamento
+    type: string
+    required: true
+    description: "Código y nombre del departamento (ej: '05 - Antioquia')."
+    examples: ["05 - Antioquia", "15 - Boyacá"]
+
+  - name: Municipio
+    type: string
+    required: true
+    description: "Código y nombre del municipio (ej: '05088 - Bello')."
+    examples: ["05088 - Bello", "05541 - Peñol"]
+
+  - name: Año
+    type: int
+    required: true
+    description: "Año del registro (ej: 2009–2021)."
+    constraints:
+      min: 1900
+      max: 2100
+
+  - name: TipoAtencion
+    type: string
+    required: true
+    description: "Categoría del servicio: CONSULTAS, URGENCIAS, HOSPITALIZACIONES, PROCEDIMIENTOS DE SALUD."
+    accepted_values:
+      - CONSULTAS
+      - URGENCIAS
+      - HOSPITALIZACIONES
+      - PROCEDIMIENTOS DE SALUD
+
+  - name: Diagnostico
+    type: string
+    required: true
+    description: >
+      Diagnóstico en formato 'CODIGO - DESCRIPCIÓN', donde el código se aproxima a CIE-10
+      (ej: 'I500 - INSUFICIENCIA CARDIACA CONGESTIVA').
+    examples:
+      - "I500 - INSUFICIENCIA CARDIACA CONGESTIVA"
+      - "K359 - APENDICITIS AGUDA, NO ESPECIFICADA"
+
+  - name: NumeroAtenciones
+    type: int
+    required: true
+    description: "Conteo de atenciones para la combinación de llaves (>= 0)."
+    constraints:
+      min: 0
+
+encoding_recommendation:
+  - "latin-1"
+  - "cp1252"
+
+notes:
+  - "Este dataset es agregado; no contiene identificadores personales."
+  - "El ETL puede derivar campos: codigo_departamento, nombre_departamento, codigo_municipio, nombre_municipio, cie10, dx_desc."

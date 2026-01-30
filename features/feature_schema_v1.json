@@ -1,0 +1,82 @@
+{
+  "dataset": "features_v1",
+  "path": "features/features.parquet",
+  "entity_key": "entity_id",
+  "columns": {
+    "entity_id": {
+      "required": true,
+      "type": "int",
+      "nullable": false,
+      "unique": true
+    },
+
+    "diagnostico_principal": {
+      "required": false,
+      "type": "string",
+      "nullable": true,
+      "max_null_rate": 0.30
+    },
+    "diagnostico_categoria": {
+      "required": false,
+      "type": "string",
+      "nullable": true,
+      "max_null_rate": 0.30
+    },
+
+    "anio": {
+      "required": false,
+      "type": "int",
+      "nullable": true,
+      "min": 1900,
+      "max": 2100,
+      "max_null_rate": 0.40
+    },
+
+    "atenciones": {
+      "required": true,
+      "type": "int",
+      "nullable": false,
+      "min": 1
+    },
+    "log_atenciones": {
+      "required": true,
+      "type": "float",
+      "nullable": false,
+      "min": 0
+    },
+
+    "adulto_mayor": {
+      "required": true,
+      "type": "int",
+      "nullable": false,
+      "allowed": [0, 1]
+    },
+
+    "riesgo_score": {
+      "required": true,
+      "type": "int",
+      "nullable": false,
+      "min": 0,
+      "max": 100
+    },
+    "nivel_riesgo": {
+      "required": true,
+      "type": "string",
+      "nullable": false,
+      "allowed": ["low", "medium", "high"]
+    },
+    "alerta_preventiva": {
+      "required": true,
+      "type": "int",
+      "nullable": false,
+      "allowed": [0, 1]
+    },
+
+    "perfil_paciente": {
+      "required": false,
+      "type": "string",
+      "nullable": true,
+      "max_null_rate": 0.50
+    }
+  }
+}

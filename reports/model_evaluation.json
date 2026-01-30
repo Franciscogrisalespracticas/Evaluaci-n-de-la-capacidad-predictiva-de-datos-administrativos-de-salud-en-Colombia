@@ -1,0 +1,54 @@
+{
+  "evaluated_at": "2026-01-26T20:34:46.201465",
+  "model_path": "models/artifacts/baseline_20260126_203411_a14f8afb.joblib",
+  "task": "classification",
+  "target": "nivel_riesgo",
+  "rows_test": 300000,
+  "cols_used": [
+    "anio",
+    "edad",
+    "grupo_edad",
+    "adulto_mayor",
+    "sexo",
+    "mes_visita",
+    "alerta_preventiva"
+  ],
+  "confusion_matrix": [
+    [
+      0,
+      284237
+    ],
+    [
+      0,
+      15763
+    ]
+  ],
+  "classification_report": {
+    "low": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 284237.0
+    },
+    "medium": {
+      "precision": 0.05254333333333333,
+      "recall": 1.0,
+      "f1-score": 0.09984070331229435,
+      "support": 15763.0
+    },
+    "accuracy": 0.05254333333333333,
+    "macro avg": {
+      "precision": 0.026271666666666665,
+      "recall": 0.5,
+      "f1-score": 0.04992035165614717,
+      "support": 300000.0
+    },
+    "weighted avg": {
+      "precision": 0.0027608018777777778,
+      "recall": 0.05254333333333333,
+      "f1-score": 0.00524596335437232,
+      "support": 300000.0
+    }
+  },
+  "roc_auc": 0.5052080449412778
+}

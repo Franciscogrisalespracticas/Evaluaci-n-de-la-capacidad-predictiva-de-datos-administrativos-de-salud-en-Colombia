@@ -1,0 +1,24 @@
+dataset:
+  features_path: "features/features.parquet"
+
+modeling:
+  task: "regression"
+  target: "riesgo_score"
+  id_columns: ["entity_id"]
+  group_column: "entity_id"
+  drop_columns:
+    - fecha_visita
+    - nivel_riesgo
+    - atenciones
+    - log_atenciones
+    - diagnostico_principal
+    - diagnostico_categoria
+    - dx_letter
+    - perfil_paciente
+  test_size: 0.2
+  random_state: 42
+
+output:
+  model_dir: "models/artifacts"
+  reports_dir: "reports"
+  experiments_dir: "experiments"

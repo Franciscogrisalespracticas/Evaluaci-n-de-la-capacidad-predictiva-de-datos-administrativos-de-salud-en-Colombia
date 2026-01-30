@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-01-26T17:55:07.166411+00:00",
+  "rows_sampled": 200000,
+  "columns": [
+    {
+      "name": "Departamento",
+      "dtype": "string",
+      "nulls": 0,
+      "null_ratio": 0.0,
+      "sample_values": [
+        "05 - Antioquia",
+        "05 - Antioquia",
+        "05 - Antioquia",
+        "05 - Antioquia",
+        "05 - Antioquia"
+      ]
+    },
+    {
+      "name": "Municipio",
+      "dtype": "string",
+      "nulls": 0,
+      "null_ratio": 0.0,
+      "sample_values": [
+        "05212 - Copacabana",
+        "05576 - Pueblorrico",
+        "05086 - Belmira",
+        "05490 - NecoclÃ­",
+        "05212 - Copacabana"
+      ]
+    },
+    {
+      "name": "Año",
+      "dtype": "Int64",
+      "nulls": 0,
+      "null_ratio": 0.0,
+      "sample_values": [
+        "2012",
+        "2011",
+        "2014",
+        "2015",
+        "2012"
+      ]
+    },
+    {
+      "name": "TipoAtencion",
+      "dtype": "string",
+      "nulls": 0,
+      "null_ratio": 0.0,
+      "sample_values": [
+        "CONSULTAS",
+        "CONSULTAS",
+        "PROCEDIMIENTOS DE SALUD",
+        "CONSULTAS",
+        "CONSULTAS"
+      ]
+    },
+    {
+      "name": "Diagnostico",
+      "dtype": "string",
+      "nulls": 0,
+      "null_ratio": 0.0,
+      "sample_values": [
+        "F431 - TRASTORNO DE ESTRÃ‰S POSTRAUMATICO",
+        "C779 - TUMOR MALIGNO DEL GANGLIO LINFATICO, SITIO NO ESPECIFICADO",
+        "Z340 - SUPERVISION DE PRIMER EMBARAZO NORMAL",
+        "M545 - LUMBAGO NO ESPECIFICADO",
+        "F510 - INSOMNIO NO ORGANICO"
+      ]
+    },
+    {
+      "name": "NumeroAtenciones",
+      "dtype": "Int64",
+      "nulls": 0,
+      "null_ratio": 0.0,
+      "sample_values": [
+        "2",
+        "1",
+        "48",
+        "961",
+        "32"
+      ]
+    }
+  ]
+}

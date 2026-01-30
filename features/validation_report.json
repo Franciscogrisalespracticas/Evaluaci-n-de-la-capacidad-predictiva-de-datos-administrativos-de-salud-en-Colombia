@@ -1,0 +1,77 @@
+{
+  "generated_at_utc": "2026-01-26T22:24:40.491798+00:00",
+  "dataset": "features_v1",
+  "data_path": "features\\features.parquet",
+  "rows": 1500000,
+  "cols": 17,
+  "errors_count": 0,
+  "warnings_count": 0,
+  "errors": [],
+  "warnings": [],
+  "column_stats": {
+    "entity_id": {
+      "null_rate": 0.0,
+      "dtype": "int64",
+      "min": 0.0,
+      "max": 1499999.0
+    },
+    "diagnostico_principal": {
+      "null_rate": 0.0,
+      "dtype": "string",
+      "unique": 11085
+    },
+    "diagnostico_categoria": {
+      "null_rate": 0.0,
+      "dtype": "str",
+      "unique": 27
+    },
+    "anio": {
+      "null_rate": 0.0,
+      "dtype": "Int64",
+      "min": 2009.0,
+      "max": 2021.0
+    },
+    "atenciones": {
+      "null_rate": 0.0,
+      "dtype": "int64",
+      "min": 1.0,
+      "max": 2716777.0
+    },
+    "log_atenciones": {
+      "null_rate": 0.0,
+      "dtype": "float64",
+      "min": 0.6931471805599453,
+      "max": 14.814957177304304
+    },
+    "adulto_mayor": {
+      "null_rate": 0.0,
+      "dtype": "int64",
+      "min": 0.0,
+      "max": 0.0
+    },
+    "riesgo_score": {
+      "null_rate": 0.0,
+      "dtype": "int64",
+      "min": 3.0,
+      "max": 45.0
+    },
+    "nivel_riesgo": {
+      "null_rate": 0.0,
+      "dtype": "str",
+      "unique": 2
+    },
+    "alerta_preventiva": {
+      "null_rate": 0.0,
+      "dtype": "int64",
+      "min": 0.0,
+      "max": 0.0
+    },
+    "perfil_paciente": {
+      "null_rate": 0.0,
+      "dtype": "str",
+      "unique": 2
+    }
+  },
+  "schema_path": "features\\feature_schema_v1.json",
+  "status": "ok"
+}

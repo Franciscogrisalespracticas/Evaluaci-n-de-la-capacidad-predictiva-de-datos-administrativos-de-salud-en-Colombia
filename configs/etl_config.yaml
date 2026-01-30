@@ -1,0 +1,41 @@
+dataset_name: "RIPS"
+
+paths:
+  raw_csv: "data/raw/Rips.csv"
+  reports_dir: "reports"
+  processed_dir: "data/processed"
+
+csv:
+  encoding: "utf-8"
+  sep: ","
+  low_memory: true
+
+validation:
+  fail_on_missing_columns: true
+  fail_on_type_mismatch: false   # al inicio lo dejamos en false, luego lo subimos a true
+  sample_rows_for_profile: 20000
+
+bronze:
+  output_dir: "data/processed/bronze"
+  dataset_prefix: "rips_bronze"
+  chunk_rows: 500000
+  parquet_compression: "snappy"
+
+silver:
+  input_dir: "data/processed/bronze"
+  output_dir: "data/processed/silver"
+  dataset_prefix: "rips_silver"
+  drop_unexpected_columns: true
+  parse_dates: true
+  deduplicate: false
+  deduplicate_subset: []
+  max_parts: 0  # 0 = todas. Ej: 3 para probar rápido
+
+gold:
+  input_dir: "data/processed/silver"
+  output_dir: "data/processed/gold"
+  max_parts: 0         # prueba rápida; luego 0 para todo
+  metrics:
+    atenciones_por_anio: "rips_atenciones_por_anio.parquet"
+    top_diagnosticos_por_anio: "rips_top_diagnosticos_por_anio.parquet"
+  top_n: 10

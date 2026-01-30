@@ -1,0 +1,19 @@
+{
+  "entity_id": { "type": "int", "nullable": false },
+
+  "diagnostico_principal": { "type": "string", "nullable": true },
+  "diagnostico_categoria": { "type": "category", "nullable": true },
+
+  "anio": { "type": "int", "nullable": true },
+
+  "atenciones": { "type": "int", "min": 1 },
+  "log_atenciones": { "type": "float", "min": 0 },
+
+  "adulto_mayor": { "type": "int", "allowed": [0, 1] },
+
+  "riesgo_score": { "type": "int", "min": 0, "max": 100 },
+  "nivel_riesgo": { "type": "category", "allowed": ["low", "medium", "high"] },
+  "alerta_preventiva": { "type": "int", "allowed": [0, 1] },
+
+  "perfil_paciente": { "type": "category", "nullable": true }
+}

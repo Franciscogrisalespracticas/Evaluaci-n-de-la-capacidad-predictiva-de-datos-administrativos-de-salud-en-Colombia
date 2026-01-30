@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-01-26T07:54:51.153108",
+  "sample_rows": 50000,
+  "columns_count": 6,
+  "columns": [
+    "Departamento",
+    "Municipio",
+    "Año",
+    "TipoAtencion",
+    "Diagnostico",
+    "NumeroAtenciones"
+  ],
+  "dtypes": {
+    "Departamento": "str",
+    "Municipio": "str",
+    "Año": "int64",
+    "TipoAtencion": "str",
+    "Diagnostico": "str",
+    "NumeroAtenciones": "int64"
+  },
+  "missing_top15": {
+    "Departamento": 0,
+    "Municipio": 0,
+    "Año": 0,
+    "TipoAtencion": 0,
+    "Diagnostico": 0,
+    "NumeroAtenciones": 0
+  },
+  "missing_pct_top15": {
+    "Departamento": 0.0,
+    "Municipio": 0.0,
+    "Año": 0.0,
+    "TipoAtencion": 0.0,
+    "Diagnostico": 0.0,
+    "NumeroAtenciones": 0.0
+  },
+  "duplicated_rows_in_sample": 0
+}

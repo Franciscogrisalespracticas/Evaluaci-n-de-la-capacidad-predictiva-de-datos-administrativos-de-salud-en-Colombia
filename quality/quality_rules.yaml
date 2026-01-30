@@ -1,0 +1,87 @@
+version: 1
+dataset: rips_aggregate
+description: >
+  Reglas de validación para asegurar consistencia y calidad del dataset agregado
+  (atenciones por territorio, año, tipo de atención y diagnóstico).
+
+severity_levels: [critical, warning]
+
+rules:
+  # -------------------------
+  # Reglas CRÍTICAS (bloquean para "clean")
+  # -------------------------
+  - id: not_null_core
+    severity: critical
+    type: not_null
+    columns:
+      - Departamento
+      - Municipio
+      - Año
+      - TipoAtencion
+      - Diagnostico
+      - NumeroAtenciones
+    message: "Ningún campo core puede ser nulo."
+
+  - id: year_range
+    severity: critical
+    type: range
+    column: Año
+    min: 1900
+    max: 2100
+    message: "Año fuera de rango razonable."
+
+  - id: num_atenciones_non_negative
+    severity: critical
+    type: range
+    column: NumeroAtenciones
+    min: 0
+    message: "NumeroAtenciones no puede ser negativo."
+
+  # -------------------------
+  # Reglas WARNING (no bloquean, pero se reportan)
+  # -------------------------
+  - id: tipoatencion_accepted
+    severity: warning
+    type: accepted_values
+    column: TipoAtencion
+    values:
+      - CONSULTAS
+      - URGENCIAS
+      - HOSPITALIZACIONES
+      - PROCEDIMIENTOS DE SALUD
+    message: "TipoAtencion no está en el catálogo esperado."
+
+  - id: departamento_format
+    severity: warning
+    type: regex
+    column: Departamento
+    pattern: "^\\d{2}\\s-\\s.+$"
+    message: "Departamento no cumple formato 'DD - Nombre'."
+
+  - id: municipio_format
+    severity: warning
+    type: regex
+    column: Municipio
+    pattern: "^\\d{5}\\s-\\s.+$"
+    message: "Municipio no cumple formato 'DDDDD - Nombre'."
+
+  - id: diagnostico_format
+    severity: warning
+    type: regex
+    column: Diagnostico
+    pattern: "^[A-Z][0-9]{2,3}[A-Z0-9]*\\s-\\s.+$"
+    message: "Diagnostico no parece formato 'CODIGO - DESCRIPCIÓN'."
+
+deduplication:
+  description: "Duplicados se evalúan por llaves lógicas."
+  keys:
+    - Departamento
+    - Municipio
+    - Año
+    - TipoAtencion
+    - Diagnostico
+
+reporting:
+  outputs:
+    - reports/quality_summary.json
+    - reports/quality_issues_sample.csv
